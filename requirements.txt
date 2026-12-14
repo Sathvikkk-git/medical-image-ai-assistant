@@ -1,0 +1,16 @@
+# Works with 64-bit Python 3.10 - 3.12 (tested on Windows 11 with Python 3.12).
+#
+# The models are Keras 2 ".h5" files. TensorFlow >= 2.16 uses Keras 3 by default,
+# so we also install "tf-keras" (Keras 2). pipeline.py sets TF_USE_LEGACY_KERAS=1
+# automatically, so you do not need to do anything.
+# tensorflow and tf-keras versions must match (both 2.18.x here).
+tensorflow==2.18.1
+tf-keras==2.18.0
+streamlit==1.45.1
+numpy==1.26.4
+pillow==11.2.1
+h5py==3.14.0
+
+# Only needed for scripts/verify_setup.py --data-root and for the training scripts
+scikit-learn==1.7.0
+pandas==2.3.0

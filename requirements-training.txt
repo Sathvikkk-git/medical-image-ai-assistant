@@ -1,0 +1,7 @@
+# Extra packages used by the scripts in training/ and experiments/
+-r requirements.txt
+matplotlib==3.10.3
+seaborn==0.13.2
+opencv-python==4.11.0.86
+scikit-image==0.25.2
+joblib==1.5.1

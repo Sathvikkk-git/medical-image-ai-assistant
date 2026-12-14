@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Datasets are NOT part of the repository (several GB). See docs/TRAINING.md.
+data/
+secondary_data/
+
+# Large intermediate files from experiments
+*.csv
+*.joblib
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local working notes (not published)
+docs/PROJECT_FACTS.md

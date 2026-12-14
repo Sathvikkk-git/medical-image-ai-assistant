@@ -1,0 +1,6 @@
+[server]
+# Medical images can be large; allow uploads up to 50 MB
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
